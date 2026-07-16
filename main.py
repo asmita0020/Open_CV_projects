@@ -1,4 +1,4 @@
-                                             # Pink Color detection 
+                                          # Pink Color detection 
 import cv2
 from util import get_limits
 
